@@ -1,0 +1,5 @@
+.venv/
+bookings.db
+bookings.csv
+.env
+__pycache__
